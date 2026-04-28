@@ -1,0 +1,14 @@
+{
+  "plansDirectory": ".claude/plans",
+  "permissions": {
+    "allow": [      
+      "Bash(curl:*)",
+      "Bash(grep -n:*)",
+      "Bash(grep -r:*)",
+      "Bash(grep -rn:*)",
+      "Bash(find:*)",
+      "Bash(npx tsc:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

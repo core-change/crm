@@ -1,0 +1,6 @@
+@CoreChangeCrm.Api_HostAddress = http://localhost:5108
+
+GET {{CoreChangeCrm.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
